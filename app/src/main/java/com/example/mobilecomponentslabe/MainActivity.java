@@ -25,5 +25,4 @@ public class MainActivity extends AppCompatActivity {
         btn3.setOnClickListener(v -> startActivity(new Intent(this, RoomActivity.class)));
         btn4.setOnClickListener(v -> startActivity(new Intent(this, AlarmActivity.class)));
     }
-
 }
