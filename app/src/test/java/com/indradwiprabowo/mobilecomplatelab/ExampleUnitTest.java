@@ -1,4 +1,4 @@
-package com.example.mobilecomponentslabe;
+package com.indradwiprabowo.mobilecomplatelab;
 
 import org.junit.Test;
 

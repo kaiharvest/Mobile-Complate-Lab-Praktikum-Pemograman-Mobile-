@@ -1,9 +1,9 @@
-package com.example.mobilecomponentslabe.alarm;
+package com.indradwiprabowo.mobilecomplatelab.alarm;
 
 import android.app.*;
 import android.content.*;
 import androidx.core.app.NotificationCompat;
-import com.example.mobilecomponentslabe.R;
+import com.indradwiprabowo.mobilecomplatelab.R;
 
 public class AlarmReceiver extends BroadcastReceiver {
     @Override

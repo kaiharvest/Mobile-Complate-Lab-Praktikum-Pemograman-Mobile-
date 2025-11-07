@@ -1,4 +1,4 @@
-package com.example.mobilecomponentslabe.alarm;
+package com.indradwiprabowo.mobilecomplatelab.alarm;
 
 import android.Manifest;
 import android.app.*;
@@ -11,7 +11,7 @@ import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
-import com.example.mobilecomponentslabe.R;
+import com.indradwiprabowo.mobilecomplatelab.R;
 
 public class AlarmActivity extends AppCompatActivity {
 

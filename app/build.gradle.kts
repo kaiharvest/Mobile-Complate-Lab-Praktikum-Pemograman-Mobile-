@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.mobilecomponentslabe"
+    namespace = "com.indradwiprabowo.mobilecomplatelab"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.mobilecomponentslabe"
+        applicationId = "com.indradwiprabowo.mobilecomplatelab"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

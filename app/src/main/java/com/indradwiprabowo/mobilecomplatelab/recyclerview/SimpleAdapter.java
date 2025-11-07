@@ -1,10 +1,10 @@
-package com.example.mobilecomponentslabe.recyclerview;
+package com.indradwiprabowo.mobilecomplatelab.recyclerview;
 
 import android.view.*;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
-import com.example.mobilecomponentslabe.R;
+import com.indradwiprabowo.mobilecomplatelab.R;
 import java.util.List;
 
 public class SimpleAdapter extends RecyclerView.Adapter<SimpleAdapter.ViewHolder> {

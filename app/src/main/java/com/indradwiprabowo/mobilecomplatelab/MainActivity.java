@@ -1,13 +1,17 @@
-package com.example.mobilecomponentslabe;
+package com.indradwiprabowo.mobilecomplatelab;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.mobilecomponentslabe.sharedprefs.SharedPrefsActivity;
-import com.example.mobilecomponentslabe.recyclerview.RecyclerViewActivity;
-import com.example.mobilecomponentslabe.roomdb.RoomActivity;
-import com.example.mobilecomponentslabe.alarm.AlarmActivity;
+import com.indradwiprabowo.mobilecomplatelab.sharedprefs.SharedPrefsActivity;
+import com.indradwiprabowo.mobilecomplatelab.recyclerview.RecyclerViewActivity;
+import com.indradwiprabowo.mobilecomplatelab.roomdb.RoomActivity;
+import com.indradwiprabowo.mobilecomplatelab.alarm.AlarmActivity;
+
+// NAMA: INDRA DWI PRABOWO
+// NIM: C2C023176
+// KELAS: E
 
 public class MainActivity extends AppCompatActivity {
     @Override

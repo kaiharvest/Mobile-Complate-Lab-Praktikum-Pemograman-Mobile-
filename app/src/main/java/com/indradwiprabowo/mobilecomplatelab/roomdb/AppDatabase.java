@@ -1,4 +1,4 @@
-package com.example.mobilecomponentslabe.roomdb;
+package com.indradwiprabowo.mobilecomplatelab.roomdb;
 
 import androidx.room.Database;
 import androidx.room.RoomDatabase;

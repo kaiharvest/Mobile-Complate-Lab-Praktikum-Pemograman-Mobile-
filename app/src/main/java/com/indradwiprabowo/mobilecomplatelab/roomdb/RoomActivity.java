@@ -1,10 +1,10 @@
-package com.example.mobilecomponentslabe.roomdb;
+package com.indradwiprabowo.mobilecomplatelab.roomdb;
 
 import android.os.Bundle;
 import android.widget.*;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.room.*;
-import com.example.mobilecomponentslabe.R;
+import com.indradwiprabowo.mobilecomplatelab.R;
 import java.util.List;
 
 public class RoomActivity extends AppCompatActivity {

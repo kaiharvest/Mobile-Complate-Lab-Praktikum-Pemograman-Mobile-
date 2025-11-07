@@ -1,10 +1,10 @@
-package com.example.mobilecomponentslabe.sharedprefs;
+package com.indradwiprabowo.mobilecomplatelab.sharedprefs;
 
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.*;
 import androidx.appcompat.app.AppCompatActivity;
-import com.example.mobilecomponentslabe.R;
+import com.indradwiprabowo.mobilecomplatelab.R;
 
 public class SharedPrefsActivity extends AppCompatActivity {
     EditText edtName, edtNote;
